@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 0;
+    padding: 0;
+}
+.header{
+    background-color: rgb(209, 91, 91);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.header img{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+.navbar{
+    background-color: white;
+    text-align: center;
+    padding: 15px;
+    word-spacing: 20px;
+}
+.navbar a{
+    text-decoration: none;
+    color: red;
+    font-size: 20px;
+    margin: 20px;
+}
+.navbar a:hover{
+    color: white;
+    background-color: darkgreen;
+    padding: 8px;
+    border-radius: 5px;
+}
+.objective{
+    background-color: white;
+    width: 70%;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+.objective h1{
+    color: black;
+}
+.objective p{
+    font-size: 20px;
+    line-height: 1.6;
+    color: green;
+}
+.btn{
+    display: block;
+    width: 150px;
+    margin: 30px auto;
+    padding: 12px 20px;
+    color: black;
+
+    text-align: center;
+    text-decoration: none;
+
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.5s;
+}
+.btn:hover{
+    background-color: darkgreen;
+    transform: scale(1.5);
+}

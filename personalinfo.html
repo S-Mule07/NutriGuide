@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Information</title>
+    <link rel="stylesheet" href="./personalinfo.css">
+</head>
+<body>
+<div class="container">
+
+<h1>Personal Information</h1>
+ <form id="personalInfo">
+ <fieldset>
+
+ <label for="">Full Name</label><br>
+ <input type="text" placeholder="Enter your full name" required>
+ <br><br>
+
+ <label for="">Age</label><br>
+ <input type="number" placeholder="Enter your age" required>
+ <br><br>
+
+ <label for="">Gender</label><br>
+ <input type="radio" name="gender"> Male
+ <input type="radio" name="gender"> Female
+ <input type="radio" name="gender"> Other
+ <br><br>
+
+ <label for="">Height (cm)</label><br>
+ <input type="number" placeholder="Enter your height" required>
+ <br><br>
+
+ <label for="">Weight (kg)</label><br>
+ <input type="number" placeholder="Enter your weight" required>
+ <br><br>
+
+ <label for="">Phone Number</label><br>
+ <input type="tel" placeholder="Enter your phone number">
+ <br><br>
+
+ <label for="">Email</label><br>
+ <input type="email" placeholder="Enter your email">
+ <br><br>
+
+ <label for="condition">Medical Condition</label>
+ <select id="condition" required>
+    <option value="">---Select---</option>
+    <option value="diabetes">Diabetes</option>
+    <option value="hypertension">Hypertension(BP)</option>
+    <option value="obesity">Obesity</option>
+    <option value="asthma">Asthma</option>
+ </select>
+ <br><br>
+ <button type="submit">Submit</button>
+</fieldset>
+</form>
+</div>
+<script>
+
+document.getElementById("personalInfo").addEventListener("submit", function(event){
+
+    event.preventDefault();
+
+    let condition = document.getElementById("condition").value;
+
+    if(condition == "diabetes"){
+        window.location.href = "diabetes.html";
+    }
+    else if(condition == "hypertension"){
+        window.location.href = "hypertension.html";
+    }
+    else if(condition == "obesity"){
+        window.location.href = "obesity.html";
+    }
+    else if(condition == "asthma"){
+        window.location.href = "asthma.html";
+    }
+    else{
+        alert("Please select a medical condition.");
+    }
+
+});
+
+</script>
+
+</body>
+</html>
